@@ -2,5 +2,6 @@
 - [Srinika Semwal](https://github.com/Srinika99)
 - [Rachit Verma](https://github.com/darkknight20032001)
 - [Pranav Tripathi](https://github.com/prnvtripathi)
+- [Gubejah Dadi] (https://github.com/23101133370087)
 - [Ritu Thakur](https://github.com/Ritu-03Thakur)
 - [Om Sarraf](http://github.com/itsOmSarraf)
